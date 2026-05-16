@@ -1,33 +1,5 @@
 <?php
-class Record {
-    public $fullName;
-    public $birthDate;
-    public $residentId;
-    public $address;
-    public $document;
-    public $contactNumber;
-
-    public function __construct($fullName, $birthDate, $address, $residentId, $document, $contactNumber)
-    {
-        $this->fullName = $fullName;
-        $this->birthDate = $birthDate;
-        $this->address = $address;
-        $this->residentId = $residentId;
-        $this->document = $document;
-        $this->contactNumber = $contactNumber;
-    }
-}
-
-class Node {
-    public $record;
-    public $next;
-
-    public function __construct($record)
-    {
-        $this->record = $record;
-        $this->next = null;
-    }
-}
+include_once 'classes/module.php';
 
 class HashTable {
     private $table;
@@ -54,10 +26,10 @@ class HashTable {
     public function insertRecord($record) {
         $index = $this->hash($record->fullName);
         $newNode = new Node($record);
-
+        
         if($this->table[$index] == null) {
             $this->table[$index] = $newNode;
-        } else {
+            } else {
             $currentNode = $this->table[$index];
             while($currentNode->next != null) {
                 $currentNode = $currentNode->next;
@@ -65,19 +37,31 @@ class HashTable {
             $currentNode->next = $newNode;
         }
     }
-
+    
     public function searchRecord($targetName) {
         $index = $this->hash($targetName);
         $currentNode = $this->table[$index];
         $matches = [];
-
+        
         while($currentNode !== null) {
             if($currentNode->record->fullName === $targetName) {
                 $matches[] = $currentNode->record;
-            }
-            $currentNode = $currentNode->next;
-        }
+                }
+                $currentNode = $currentNode->next;
+                }
 
         return empty($matches) ? "Record Not Found" : $matches;
+    }
+
+    public function getAllRecords() {
+        $allRecords = [];
+        foreach($this->table as $node) {
+            $currentNode = $node;
+            while($currentNode !== null) {
+                $allRecords[] = $currentNode->record;
+                $currentNode = $currentNode->next;
+            }
+        }
+        return $allRecords;
     }
 }

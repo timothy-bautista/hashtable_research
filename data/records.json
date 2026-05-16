@@ -1,0 +1,154 @@
+[
+    {
+        "fullName": "Juan Dela Cruz",
+        "birthDate": "1990-05-15",
+        "address": "Purok 1",
+        "residentId": "RES-001",
+        "document": "Clearance",
+        "contactNumber": "09123456789"
+    },
+    {
+        "fullName": "Maria Clara",
+        "birthDate": "1985-10-20",
+        "address": "Purok 2",
+        "residentId": "RES-002",
+        "document": "Indigency",
+        "contactNumber": "09987654321"
+    },
+    {
+        "fullName": "Ana Santos",
+        "birthDate": "1995-03-12",
+        "address": "Purok 1",
+        "residentId": "RES-003",
+        "document": "Certificate of Residency",
+        "contactNumber": "09171234567"
+    },
+    {
+        "fullName": "Ben Reyes",
+        "birthDate": "1988-07-25",
+        "address": "Purok 2",
+        "residentId": "RES-004",
+        "document": "Barangay Clearance",
+        "contactNumber": "09181234567"
+    },
+    {
+        "fullName": "Luz Garcia",
+        "birthDate": "2001-11-05",
+        "address": "Purok 3",
+        "residentId": "RES-005",
+        "document": "Certificate of Indigency",
+        "contactNumber": "09191234567"
+    },
+    {
+        "fullName": "Juan Santos",
+        "birthDate": "1975-01-30",
+        "address": "Purok 1",
+        "residentId": "RES-006",
+        "document": "Blotter Report",
+        "contactNumber": "09201234567"
+    },
+    {
+        "fullName": "Maria Cruz",
+        "birthDate": "1992-09-14",
+        "address": "Purok 4",
+        "residentId": "RES-007",
+        "document": "Business Permit",
+        "contactNumber": "09211234567"
+    },
+    {
+        "fullName": "Pedro Dela Cruz",
+        "birthDate": "1980-04-18",
+        "address": "Purok 2",
+        "residentId": "RES-008",
+        "document": "Barangay Clearance",
+        "contactNumber": "09221234567"
+    },
+    {
+        "fullName": "Elena Gomez",
+        "birthDate": "1965-12-02",
+        "address": "Purok 5",
+        "residentId": "RES-009",
+        "document": "Senior Citizen Registration",
+        "contactNumber": "09231234567"
+    },
+    {
+        "fullName": "Ricardo Bautista",
+        "birthDate": "1998-08-22",
+        "address": "Purok 3",
+        "residentId": "RES-010",
+        "document": "Certificate of Residency",
+        "contactNumber": "09241234567"
+    },
+    {
+        "fullName": "Carmen Villanueva",
+        "birthDate": "1985-06-11",
+        "address": "Purok 1",
+        "residentId": "RES-011",
+        "document": "Certificate of Indigency",
+        "contactNumber": "09251234567"
+    },
+    {
+        "fullName": "Jose Mendoza",
+        "birthDate": "1970-02-14",
+        "address": "Purok 4",
+        "residentId": "RES-012",
+        "document": "Barangay Clearance",
+        "contactNumber": "09261234567"
+    },
+    {
+        "fullName": "Teresa Fernandez",
+        "birthDate": "1999-10-09",
+        "address": "Purok 5",
+        "residentId": "RES-013",
+        "document": "Business Permit",
+        "contactNumber": "09271234567"
+    },
+    {
+        "fullName": "Manuel Lopez",
+        "birthDate": "1982-05-27",
+        "address": "Purok 2",
+        "residentId": "RES-014",
+        "document": "Blotter Report",
+        "contactNumber": "09281234567"
+    },
+    {
+        "fullName": "Rosa Aquino",
+        "birthDate": "1978-03-08",
+        "address": "Purok 3",
+        "residentId": "RES-015",
+        "document": "Barangay Clearance",
+        "contactNumber": "09291234567"
+    },
+    {
+        "fullName": "Antonio Ramos",
+        "birthDate": "2000-11-20",
+        "address": "Purok 1",
+        "residentId": "RES-016",
+        "document": "Certificate of Residency",
+        "contactNumber": "09301234567"
+    },
+    {
+        "fullName": "Sofia Castro",
+        "birthDate": "1994-07-16",
+        "address": "Purok 4",
+        "residentId": "RES-017",
+        "document": "Certificate of Indigency",
+        "contactNumber": "09311234567"
+    },
+    {
+        "fullName": "Bato Dela Rosa",
+        "birthDate": "1962-01-21",
+        "address": "Barangay Bato",
+        "residentId": "RES-017",
+        "document": "Warrant of Arrest (ICC)",
+        "contactNumber": "09311234567"
+    },
+    {
+        "fullName": "Bato Dela Rosa",
+        "birthDate": "1962-01-21",
+        "address": "Barangay Bato",
+        "residentId": "RES-017",
+        "document": "Blotter Report",
+        "contactNumber": "09311234567"
+    }
+]
