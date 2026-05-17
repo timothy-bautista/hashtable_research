@@ -3,7 +3,7 @@ require_once 'classes/module.php';
 require_once 'classes/HashTable.php';
 
 $jsonFile = 'data/records.json';
-$hashTable = new HashTable(20);
+$hashTable = new HashTable(60);
 
 if(file_exists($jsonFile)) {
     $jsonData = file_get_contents($jsonFile);
@@ -40,7 +40,7 @@ if(isset($_GET['search']) && !empty(trim($_GET['search']))) {
 <body>
     <div>
         <form method="GET">
-            <input type="search" id="search" name="search" placeholder="Enter full name" required>
+            <input type="search" id="search" name="search" placeholder="Enter Resident ID (e.g., RES-001)" required>
             <button type="submit">Search</button>
         </form>
 
@@ -48,7 +48,7 @@ if(isset($_GET['search']) && !empty(trim($_GET['search']))) {
         if($searchResults !== null) {
             echo "<h3>Search Results:</h3>";
             if($searchResults === "Record Not Found") {
-                echo "<p>No resident found with that name.</p>";
+                echo "<p>No resident found with that ID.</p>";
             } else {
                 echo "<table>";
                 echo "<tr>";
