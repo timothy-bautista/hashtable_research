@@ -3,7 +3,7 @@ require_once 'classes/module.php';
 require_once 'classes/HashTable.php';
 
 $jsonFile = 'data/records.json';
-$hashTable = new HashTable(60);
+$hashTable = new HashTable(61);
 
 if(file_exists($jsonFile)) {
     $jsonData = file_get_contents($jsonFile);
