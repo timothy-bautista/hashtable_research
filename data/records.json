@@ -136,19 +136,107 @@
         "contactNumber": "09311234567"
     },
     {
-        "fullName": "Bato Dela Rosa",
-        "birthDate": "1962-01-21",
-        "address": "Barangay Bato",
-        "residentId": "RES-017",
-        "document": "Warrant of Arrest (ICC)",
-        "contactNumber": "09311234567"
+        "fullName": "Ramon Diaz",
+        "birthDate": "1983-02-11",
+        "address": "Purok 2",
+        "residentId": "RES-018",
+        "document": "Business Permit",
+        "contactNumber": "09321234567"
     },
     {
-        "fullName": "Bato Dela Rosa",
-        "birthDate": "1962-01-21",
-        "address": "Barangay Bato",
-        "residentId": "RES-017",
+        "fullName": "Patricia Flores",
+        "birthDate": "1996-05-04",
+        "address": "Purok 3",
+        "residentId": "RES-019",
+        "document": "Barangay Clearance",
+        "contactNumber": "09331234567"
+    },
+    {
+        "fullName": "Carlos Garcia",
+        "birthDate": "1972-12-19",
+        "address": "Purok 1",
+        "residentId": "RES-020",
+        "document": "Certificate of Indigency",
+        "contactNumber": "09341234567"
+    },
+    {
+        "fullName": "Luisa Navarro",
+        "birthDate": "1989-08-30",
+        "address": "Purok 5",
+        "residentId": "RES-021",
         "document": "Blotter Report",
-        "contactNumber": "09311234567"
+        "contactNumber": "09351234567"
+    },
+    {
+        "fullName": "Roberto Perez",
+        "birthDate": "2002-01-25",
+        "address": "Purok 4",
+        "residentId": "RES-022",
+        "document": "Certificate of Residency",
+        "contactNumber": "09361234567"
+    },
+    {
+        "fullName": "Gloria Morales",
+        "birthDate": "1968-11-15",
+        "address": "Purok 2",
+        "residentId": "RES-023",
+        "document": "Senior Citizen Registration",
+        "contactNumber": "09371234567"
+    },
+    {
+        "fullName": "Fernando Ruiz",
+        "birthDate": "1991-04-08",
+        "address": "Purok 3",
+        "residentId": "RES-024",
+        "document": "Barangay Clearance",
+        "contactNumber": "09381234567"
+    },
+    {
+        "fullName": "Silvia Torres",
+        "birthDate": "1987-09-21",
+        "address": "Purok 1",
+        "residentId": "RES-025",
+        "document": "Certificate of Indigency",
+        "contactNumber": "09391234567"
+    },
+    {
+        "fullName": "Eduardo Silva",
+        "birthDate": "1979-06-14",
+        "address": "Purok 5",
+        "residentId": "RES-026",
+        "document": "Business Permit",
+        "contactNumber": "09401234567"
+    },
+    {
+        "fullName": "Marisol Reyes",
+        "birthDate": "1993-03-03",
+        "address": "Purok 4",
+        "residentId": "RES-027",
+        "document": "Blotter Report",
+        "contactNumber": "09411234567"
+    },
+    {
+        "fullName": "Vicente Castro",
+        "birthDate": "1984-10-28",
+        "address": "Purok 2",
+        "residentId": "RES-028",
+        "document": "Certificate of Residency",
+        "contactNumber": "09421234567"
+    },
+    {
+        "fullName": "Angela Medina",
+        "birthDate": "1997-07-07",
+        "address": "Purok 3",
+        "residentId": "RES-029",
+        "document": "Barangay Clearance",
+        "contactNumber": "09431234567"
+    },
+    {
+        "fullName": "Danilo Cruz",
+        "birthDate": "1976-12-05",
+        "address": "Purok 1",
+        "residentId": "RES-030",
+        "document": "Certificate of Indigency",
+        "contactNumber": "09441234567"
     }
 ]
